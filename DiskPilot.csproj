@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+
+    <AssemblyName>DiskPilot</AssemblyName>
+    <RootNamespace>DiskPilot</RootNamespace>
+    <Product>DiskPilot</Product>
+    <Description>Temporary file cleanup utility for Windows</Description>
+    <Company>DiskPilot</Company>
+    <Authors>DiskPilot</Authors>
+
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
+    <ApplicationIcon>assets\icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+</Project>
+
+
